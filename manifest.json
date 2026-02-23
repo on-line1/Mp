@@ -1,0 +1,8 @@
+{
+  "name": "MarketPro Super App",
+  "short_name": "MarketPro",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}

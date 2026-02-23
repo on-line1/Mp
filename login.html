@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login - MarketPro</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+
+<div class="bg-white p-6 rounded shadow w-80">
+<h2 class="text-xl font-bold mb-4">Login</h2>
+<input id="email" placeholder="Email" class="border p-2 w-full mb-2">
+<input id="password" type="password" placeholder="Password" class="border p-2 w-full mb-2">
+<button onclick="login(email.value,password.value)" class="bg-blue-600 text-white w-full p-2 rounded">Login</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
